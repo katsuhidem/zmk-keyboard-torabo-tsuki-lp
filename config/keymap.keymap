@@ -23,11 +23,13 @@
         compatible = "zmk,combos";
 
         lang2 {
+            timeout-ms = <80>;
             bindings = <&kp LANG2>;
             key-positions = <29 28>;
         };
 
         lang1 {
+            timeout-ms = <80>;
             bindings = <&kp LANG1>;
             key-positions = <32 33>;
         };
