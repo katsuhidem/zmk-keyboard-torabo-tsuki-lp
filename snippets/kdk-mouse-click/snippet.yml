@@ -1,0 +1,4 @@
+name: kdk-mouse-click
+append:
+  EXTRA_DTC_OVERLAY_FILE: kdk-mouse-click.overlay
+  DTS_EXTRA_CPPFLAGS: -DTORABO_TSUKI_LP_KDK_MOUSE_CLICK

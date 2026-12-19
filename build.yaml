@@ -23,3 +23,12 @@ include:
     shield: torabo_tsuki_lp_right
     snippet: "studio-rpc-usb-uart split-central input-trackball input-listener input-split-listener"
     artifact-name: torabo_tsuki_lp_double_ball_right_central
+
+  - board: bmp_boost
+    shield: torabo_tsuki_lp_left
+    snippet: "studio-rpc-usb-uart kdk-mouse-click"
+    artifact-name: torabo_tsuki_lp_kdk_click_left_peripheral
+  - board: bmp_boost
+    shield: torabo_tsuki_lp_right
+    snippet: "studio-rpc-usb-uart split-central input-trackball input-listener kdk-mouse-click"
+    artifact-name: torabo_tsuki_lp_kdk_click_right_central

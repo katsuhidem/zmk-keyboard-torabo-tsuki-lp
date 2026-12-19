@@ -82,6 +82,8 @@
 &kp LCTRL  &mt LEFT_GUI ESCAPE  &kp LCTRL  &kp LALT  &mt LEFT_WIN LEFT_SHIFT  &lt 1 SPACE  &lt_bspc 5 BSPC  &mt RIGHT_SHIFT BSPC  &lt 2 ENTER  &kp BSPC    &kp RALT       &kp RGUI     &kp MINUS             &kp RCTRL
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
 #endif
@@ -97,6 +99,8 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans        &trans            &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &mkp MCLK
 #endif
@@ -112,6 +116,8 @@
 &trans  &trans         &trans           &trans             &trans            &trans                &trans  &trans  &trans                 &trans             &trans           &trans        &kp LS(MINUS)  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &kp C_MUTE
 #endif
@@ -127,6 +133,8 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans    &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &msc SCRL_UP &msc SCRL_DOWN &msc SCRL_LEFT &msc SCRL_RIGHT &mkp MCLK
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &hires_dial_radial_controller_button
 #endif
@@ -142,6 +150,8 @@
 &trans  &trans          &trans        &trans        &trans        &trans      &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &trans &trans &trans &trans &trans
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &trans
 #endif
@@ -157,6 +167,8 @@
 &trans  &trans                &trans  &trans  &trans  &trans   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
 &trans &trans &trans &trans &trans
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+&mkp RCLK &mkp LCLK
 #elif defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
 &trans
 #endif

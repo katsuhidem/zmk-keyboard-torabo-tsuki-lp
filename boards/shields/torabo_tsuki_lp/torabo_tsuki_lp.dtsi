@@ -13,7 +13,7 @@
         compatible = "zmk,matrix-transform";
         columns = <14>;
         rows = <
-#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL) || defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
             6
 #else
             4
@@ -26,6 +26,8 @@
             RC(4,1) RC(4,2) RC(4,3) RC(4,4) RC(4,5) RC(4,6) RC(4,13) RC(4,12) RC(4,11) RC(4,10) RC(4,9) RC(4,8)
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
             RC(5,0) RC(5,1) RC(5,2) RC(5,3) RC(5,4)
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+            RC(5,0) RC(5,1)
 #endif
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
             RC(5,5)
@@ -37,7 +39,7 @@
         compatible = "zmk,matrix-transform";
         columns = <14>;
         rows = <
-#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL) || defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
             6
 #else
             4
@@ -50,6 +52,8 @@
             RC(4,0) RC(4,1) RC(4,2) RC(4,3) RC(4,4) RC(4,5) RC(4,6) RC(4,13) RC(4,12) RC(4,11) RC(4,10) RC(4,9) RC(4,8) RC(4,7)
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
             RC(5,0) RC(5,1) RC(5,2) RC(5,3) RC(5,4)
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+            RC(5,0) RC(5,1)
 #endif
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
             RC(5,5)
@@ -61,7 +65,7 @@
         compatible = "zmk,matrix-transform";
         columns = <14>;
         rows = <
-#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
+#if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH) || defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL) || defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
             6
 #else
             5
@@ -75,6 +79,8 @@
             RC(4,0) RC(4,1) RC(4,2) RC(4,3) RC(4,4) RC(4,5) RC(4,6) RC(4,13) RC(4,12) RC(4,11) RC(4,10) RC(4,9) RC(4,8) RC(4,7)
 #if defined(TORABO_TSUKI_LP_KSCAN_4_DIRECTION_SWITCH)
             RC(5,0) RC(5,1) RC(5,2) RC(5,3) RC(5,4)
+#elif defined(TORABO_TSUKI_LP_KDK_MOUSE_CLICK)
+            RC(5,0) RC(5,1)
 #endif
 #if defined(TORABO_TSUKI_LP_INPUT_HIRES_DIAL)
             RC(5,5)

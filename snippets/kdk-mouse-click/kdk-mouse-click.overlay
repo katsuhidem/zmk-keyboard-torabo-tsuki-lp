@@ -1,0 +1,35 @@
+#ifndef TORABO_TSUKI_LP_RIGHT
+/ {
+    chosen {
+        zmk,kscan = &click_composite;
+    };
+
+    // Same-side FPC reverses COM/B1/B2 (2/4/5) onto CS/SDIO/SCLK (5/3/2).
+    click_buttons: click_buttons {
+        compatible = "zmk,kscan-gpio-matrix";
+        row-gpios = <&gpio0 20 GPIO_ACTIVE_HIGH>;
+        col-gpios = <&gpio0 16 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+                    <&gpio0 18 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
+        wakeup-source;
+    };
+
+    click_composite: click_composite {
+        compatible = "zmk,kscan-composite";
+        rows = <6>;
+        columns = <7>;
+
+        matrix {
+            kscan = <&kscan0>;
+        };
+
+        buttons {
+            kscan = <&click_buttons>;
+            row-offset = <5>;
+        };
+    };
+};
+
+&physical_layout_s { kscan = <&click_composite>; };
+&physical_layout_m { kscan = <&click_composite>; };
+&physical_layout_l { kscan = <&click_composite>; };
+#endif
